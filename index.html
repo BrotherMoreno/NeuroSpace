@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroSpace — Adapta tu entorno digital</title>
+  <meta name="description" content="NeuroSpace usa inteligencia contextual para mejorar tu concentración y reducir la fatiga cognitiva mientras trabajas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════ -->
+<nav id="nav">
+  <a href="#inicio" class="nav-logo" data-scroll>
+    <span class="nav-logo-icon"><img src="Logo.png" alt="" /></span>
+    NEUROSPACE
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#inicio" data-scroll>Inicio</a></li>
+    <li><a href="#beneficios" data-scroll>Beneficios</a></li>
+    <li><a href="#como-funciona" data-scroll>Cómo funciona</a></li>
+    <li><a href="#planes" data-scroll>Planes</a></li>
+    <li><a href="#nosotros" data-scroll>Nosotros</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <button class="btn-primary" data-auth="signup">Comenzar</button>
+    <button class="btn-ghost" data-auth="login">Iniciar sesión</button>
+  </div>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Menú móvil -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" data-scroll>Inicio</a>
+  <a href="#beneficios" data-scroll>Beneficios</a>
+  <a href="#como-funciona" data-scroll>Cómo funciona</a>
+  <a href="#planes" data-scroll>Planes</a>
+  <a href="#nosotros" data-scroll>Nosotros</a>
+  <div class="mobile-menu-actions">
+    <button class="btn-ghost" data-auth="login">Iniciar sesión</button>
+    <button class="btn-primary" data-auth="signup">Comenzar</button>
+  </div>
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="section hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="hero-text reveal">
+      <span class="eyebrow">Productividad consciente</span>
+      <h1>Adapta tu entorno<br>digital <span>a tu mente.</span></h1>
+      <p>NeuroSpace usa inteligencia contextual para mejorar tu concentración y reducir la fatiga cognitiva mientras trabajas.</p>
+      <div class="hero-actions">
+        <button class="btn-primary btn-lg" data-auth="signup">Comenzar gratis</button>
+        <button class="btn-play" data-scroll-to="#como-funciona">
+          <span class="btn-play-icon">▶</span>
+          Ver cómo funciona
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-image reveal">
+      <img src="neurospace_fondo.jpg" alt="Persona trabajando en su computadora con NeuroSpace activo" class="hero-illustration" />
+
+      <div class="hero-badge badge-1">
+        <div class="badge-ring"><div class="badge-ring-inner">84%</div></div>
+        <div>
+          <div class="badge-label">Concentración</div>
+          <div class="badge-sub">En la última hora</div>
+        </div>
+      </div>
+
+      <div class="hero-badge badge-2">
+        <div class="badge-smiley">😊</div>
+        <div>
+          <div class="badge-label">Fatiga mental</div>
+          <div class="badge-status">Baja</div>
+        </div>
+      </div>
+
+      <div class="hero-badge badge-3">
+        <div class="badge-shield">🛡️</div>
+        <div>
+          <div class="badge-sub">Distracciones bloqueadas</div>
+          <div class="badge-value">23</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#beneficios" data-scroll aria-label="Desplazar hacia abajo">
+    <span></span>
+  </a>
+</section>
+
+<!-- ══════════ PROBLEMS ══════════ -->
+<section class="section problems" id="beneficios">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">El problema</span>
+      <h2>Problemas que enfrentamos cada día</h2>
+    </div>
+    <div class="problems-grid">
+      <div class="problem-card reveal">
+        <div class="problem-icon icon-purple">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 00-5-5.917V4a1 1 0 10-2 0v1.083A6 6 0 006 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" stroke="#6c63ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Distracciones digitales</h3>
+        <p>Notificaciones, redes sociales y el multitasking afectan tu enfoque.</p>
+      </div>
+
+      <div class="problem-card reveal">
+        <div class="problem-icon icon-blue">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke="#3b82f6" stroke-width="1.5"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" stroke="#3b82f6" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Fatiga visual</h3>
+        <p>El brillo estático y las largas horas frente a la pantalla cansan tu mente.</p>
+      </div>
+
+      <div class="problem-card reveal">
+        <div class="problem-icon icon-green">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Bloqueos creativos</h3>
+        <p>La sobrecarga mental te impide avanzar con tus ideas.</p>
+      </div>
+
+      <div class="problem-card reveal">
+        <div class="problem-icon icon-orange">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#f97316" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Poca concentración</h3>
+        <p>Mantener el foco por largas horas se vuelve cada vez más difícil.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PROJECT ══════════ -->
+<section class="section project" id="como-funciona">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>Conoce nuestro proyecto</h2>
+    </div>
+
+    <div class="project-inner">
+      <div class="project-dashboard-dark reveal">
+        <div class="dash-dark-header"><h3 class="dash-title">Inicio</h3></div>
+
+        <div class="dash-row-three">
+          <div class="dash-card-dark">
+            <span class="card-label">Modo actual</span>
+            <div class="card-highlight-green">Deep Work</div>
+            <div class="card-timer">24:35</div>
+            <span class="card-subtext">Tiempo restante</span>
+          </div>
+
+          <div class="dash-card-dark flex-center-row">
+            <div class="progress-circle" style="--porcentaje: 78%;"><div class="progress-inner"></div></div>
+            <div>
+              <div class="card-value-lg">78%</div>
+              <span class="card-subtext-green">¡Excelente trabajo!</span>
+            </div>
+          </div>
+
+          <div class="dash-card-dark">
+            <span class="card-label">Horas enfocadas</span>
+            <div class="card-value-lg">6h 42m</div>
+            <span class="card-subtext-comparison">+1h 20m vs ayer</span>
+            <svg class="mini-chart" viewBox="0 0 100 30"><path d="M0,25 Q15,22 30,18 T60,15 T90,5 T100,2" fill="none" stroke="#00b4d8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+
+        <div class="dash-section-title">Accesos rápidos</div>
+        <div class="dash-row-three">
+          <div class="dash-action-card active-action">
+            <div class="action-icon-container">🎯</div>
+            <div class="action-text">Iniciar Deep Work</div>
+          </div>
+          <div class="dash-action-card">
+            <div class="action-icon-container">⏱️</div>
+            <div><div class="action-text">Pausas Activas</div><div class="action-sub">Sugerencias</div></div>
+          </div>
+          <div class="dash-action-card">
+            <div class="action-icon-container">🌙</div>
+            <div><div class="action-text">Filtro Luz Azul</div><div class="action-sub-blue">Activado</div></div>
+          </div>
+        </div>
+
+        <div class="dash-section-title">Resumen del día</div>
+        <div class="dash-row-four">
+          <div class="dash-stat-card"><span class="stat-label">Sesiones</span><div class="stat-value">3</div><span class="stat-sub">Completadas</span></div>
+          <div class="dash-stat-card"><span class="stat-label">Distracciones</span><div class="stat-value text-red">12</div><span class="stat-sub">Bloqueadas</span></div>
+          <div class="dash-stat-card"><span class="stat-label">Pausas</span><div class="stat-value">4</div><span class="stat-sub">Realizadas</span></div>
+          <div class="dash-stat-card"><span class="stat-label">Foco promedio</span><div class="stat-value text-green">85%</div><span class="stat-sub">Muy bueno</span></div>
+        </div>
+      </div>
+
+      <div class="project-text reveal">
+        <p><strong>NeuroSpace es una plataforma que se adapta a tu estado cognitivo en tiempo real.</strong></p>
+        <p>Usamos inteligencia contextual para optimizar tu entorno digital, reducir distracciones y ayudarte a alcanzar tu máximo potencial.</p>
+
+        <div class="app-label">Nuestra app</div>
+        <div class="app-features">
+          <div class="app-card">
+            <div class="app-card-icon" style="background:#f0eeff"><svg width="20" height="20" fill="none" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" stroke="#6c63ff" stroke-width="1.5"/><path d="M8 21h8M12 17v4" stroke="#6c63ff" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+            <h4>Monitorea tu estado cognitivo</h4>
+            <p>Brillo, color, notificaciones y más se adaptan automáticamente.</p>
+          </div>
+          <div class="app-card">
+            <div class="app-card-icon" style="background:#e8f4ff"><svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+            <h4>Ajusta tu entorno digital</h4>
+            <p>Brillo, color, notificaciones y más se adaptan automáticamente.</p>
+          </div>
+          <div class="app-card">
+            <div class="app-card-icon" style="background:#fef3c7"><svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 00-5-5.917V4a1 1 0 10-2 0v1.083A6 6 0 006 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h4>Reduce distracciones</h4>
+            <p>Bloqueamos interrupciones para que puedas enfocarte.</p>
+          </div>
+          <div class="app-card">
+            <div class="app-card-icon" style="background:#e8fff4"><svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h4>Mejora tu rendimiento</h4>
+            <p>Obtén estadísticas y recomendaciones personalizadas para ti.</p>
+          </div>
+        </div>
+
+        <div class="cta-band">
+          <p>Tu mente cambia. Tu entorno también debería hacerlo.</p>
+          <button class="btn-white" data-auth="signup">Comenzar ahora</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PLANS ══════════ -->
+<section class="section plans" id="planes">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Precios</span>
+      <h2>Nuestros planes</h2>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card reveal">
+        <div class="plan-name">Básico</div>
+        <div class="plan-tagline">Ideal para comenzar a mejorar tu enfoque.</div>
+        <div class="plan-price"><span class="plan-currency">S/</span><span class="plan-amount">0</span><span class="plan-period">/mes</span></div>
+        <hr class="plan-divider">
+        <ul class="plan-features">
+          <li><span class="check">✓</span> Monitoreo básico</li>
+          <li><span class="check">✓</span> Modo concentración</li>
+          <li><span class="check">✓</span> Estadísticas simples</li>
+        </ul>
+        <button class="plan-btn outline" data-auth="signup">Comenzar gratis</button>
+      </div>
+
+      <div class="plan-card featured reveal">
+        <div class="plan-badge">Más popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-tagline">Para usuarios que buscan mayor productividad.</div>
+        <div class="plan-price"><span class="plan-currency">S/</span><span class="plan-amount">19.90</span><span class="plan-period">/mes</span></div>
+        <hr class="plan-divider">
+        <ul class="plan-features">
+          <li><span class="check">✓</span> Todo lo del plan Básico</li>
+          <li><span class="check">✓</span> Análisis avanzado</li>
+          <li><span class="check">✓</span> Recomendaciones personalizadas</li>
+          <li><span class="check">✓</span> Bloqueo inteligente de distracciones</li>
+        </ul>
+        <button class="plan-btn filled" data-auth="signup">Elegir plan</button>
+      </div>
+
+      <div class="plan-card reveal">
+        <div class="plan-name">Premium</div>
+        <div class="plan-tagline">Para profesionales que quieren el máximo control.</div>
+        <div class="plan-price"><span class="plan-currency">S/</span><span class="plan-amount">39.90</span><span class="plan-period">/mes</span></div>
+        <hr class="plan-divider">
+        <ul class="plan-features">
+          <li><span class="check">✓</span> Todo lo del plan Pro</li>
+          <li><span class="check">✓</span> Modo profundo ilimitado</li>
+          <li><span class="check">✓</span> Reportes personalizados</li>
+          <li><span class="check">✓</span> Soporte prioritario</li>
+        </ul>
+        <button class="plan-btn outline" data-auth="signup">Elegir plan</button>
+      </div>
+    </div>
+    <div class="plans-note reveal">
+      <svg width="15" height="15" fill="none" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Puedes cambiar de plan cuando quieras.
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ABOUT ══════════ -->
+<section class="section about" id="nosotros">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Nosotros</span>
+      <h2>Hablemos</h2>
+    </div>
+
+    <div class="about-inner">
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <input type="text" class="form-field" placeholder="Nombre completo" required />
+          <input type="email" class="form-field" placeholder="Correo electrónico" required />
+        </div>
+        <input type="text" class="form-field full" placeholder="Asunto" />
+        <textarea class="form-field" placeholder="Mensaje" required></textarea>
+        <button type="submit" class="btn-submit">Enviar mensaje</button>
+      </form>
+
+      <div class="about-info reveal">
+        <div class="info-card">
+          <div class="info-icon"><svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <h4>Nuestra misión</h4>
+            <p>Mejorar la concentración y el bienestar cognitivo de las personas mediante tecnología inteligente y adaptativa.</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon"><svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <h4>Nuestro equipo</h4>
+            <p>Un grupo de estudiantes apasionados por la tecnología, la salud mental y la innovación.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="footer-logo-icon"><img src="Logo.png" alt="" /></span>
+          NEUROSPACE
+        </div>
+        <div class="footer-tagline">Tu entorno. Tu enfoque.</div>
+        <div class="footer-social">
+          <a class="social-btn" href="#" aria-label="Instagram">ig</a>
+          <a class="social-btn" href="#" aria-label="LinkedIn">in</a>
+          <a class="social-btn" href="#" aria-label="Twitter">𝕏</a>
+          <a class="social-btn" href="#" aria-label="YouTube">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Producto</h5>
+        <ul>
+          <li><a href="#beneficios" data-scroll>Beneficios</a></li>
+          <li><a href="#como-funciona" data-scroll>Cómo funciona</a></li>
+          <li><a href="#planes" data-scroll>Planes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Compañía</h5>
+        <ul>
+          <li><a href="#nosotros" data-scroll>Nosotros</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#nosotros" data-scroll>Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 NeuroSpace. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<!-- ══════════ MODAL DE LOGIN ══════════ -->
+<div class="auth-overlay" id="authOverlay" aria-hidden="true">
+  <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="auth-close" id="authClose" aria-label="Cerrar">✕</button>
+
+    <div class="auth-head">
+      <span class="auth-logo"><img src="Logo.png" alt="" /></span>
+      <h3 id="authTitle">Bienvenido de vuelta</h3>
+      <p id="authSubtitle">Inicia sesión para continuar con tu enfoque.</p>
+    </div>
+
+    <div class="auth-tabs">
+      <button class="auth-tab active" data-tab="login">Iniciar sesión</button>
+      <button class="auth-tab" data-tab="signup">Crear cuenta</button>
+      <span class="auth-tab-indicator"></span>
+    </div>
+
+    <form class="auth-form" id="authForm" novalidate>
+      <div class="auth-field" data-only="signup">
+        <label>Nombre</label>
+        <input type="text" name="name" placeholder="Tu nombre" autocomplete="name" />
+        <span class="auth-error"></span>
+      </div>
+
+      <div class="auth-field">
+        <label>Correo electrónico</label>
+        <input type="email" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" />
+        <span class="auth-error"></span>
+      </div>
+
+      <div class="auth-field">
+        <label>Contraseña</label>
+        <div class="auth-pass">
+          <input type="password" name="password" placeholder="••••••••" autocomplete="current-password" />
+          <button type="button" class="auth-pass-toggle" aria-label="Mostrar contraseña">👁</button>
+        </div>
+        <span class="auth-error"></span>
+      </div>
+
+      <div class="auth-field" data-only="signup">
+        <label>Confirmar contraseña</label>
+        <input type="password" name="confirm" placeholder="••••••••" autocomplete="new-password" />
+        <span class="auth-error"></span>
+      </div>
+
+      <div class="auth-meta" data-only="login">
+        <label class="auth-remember"><input type="checkbox" name="remember" /> Recordarme</label>
+        <a href="#" class="auth-link">¿Olvidaste tu contraseña?</a>
+      </div>
+
+      <button type="submit" class="btn-primary btn-block" id="authSubmit">Iniciar sesión</button>
+
+      <div class="auth-divider"><span>o continúa con</span></div>
+      <div class="auth-social">
+        <button type="button" class="auth-social-btn">G&nbsp;&nbsp;Google</button>
+        <button type="button" class="auth-social-btn">𝕏&nbsp;&nbsp;X</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"><span class="toast-icon">✓</span><span id="toastMsg"></span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
